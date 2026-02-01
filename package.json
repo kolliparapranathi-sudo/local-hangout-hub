@@ -1,0 +1,12 @@
+{
+  "name": "local-hangout-hub",
+  "version": "0.1.0",
+  "description": "MVP for exploring hangout places across Indian cities",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Place Details - HangoutHub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="details-page">
+
+  <div class="details-wrap">
+    <header class="details-header">
+      <button id="backBtn" class="back-btn">← Back to Places</button>
+      <h1 id="detailsTitle">Place Details</h1>
+      <div style="width: 80px;"></div>
+    </header>
+
+    <div class="details-container">
+      <div class="details-image-section">
+        <img id="detailsMainImage" src="assets/hero.jpg" alt="Place" class="details-main-image">
+        <div id="detailsThumbs" class="details-thumbs"></div>
+      </div>
+
+      <div class="details-info-section">
+        <h2 id="detailsName">Place Name</h2>
+        
+        <div class="details-rating-section">
+          <div class="rating-display">
+            <span class="rating-stars">⭐ <span id="detailsRating">4.5</span></span>
+            <span class="rating-category" id="detailsCategory">Category</span>
+          </div>
+          <a id="detailsMapLink" href="#" target="_blank" class="maps-link">📍 Open in Google Maps</a>
+        </div>
+
+        <div class="details-description">
+          <h3>About</h3>
+          <p id="detailsDescription">Description goes here</p>
+        </div>
+
+        <div class="details-features">
+          <h3>Features & Amenities</h3>
+          <div id="detailsFeaturesList" class="features-list"></div>
+        </div>
+
+        <div class="details-actions">
+          <button class="primary-btn" onclick="window.open(document.getElementById('detailsMapLink').href, '_blank')">Get Directions</button>
+          <button class="secondary-btn" id="backBtn2">Back to Places</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

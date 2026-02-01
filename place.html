@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Place Details - HangoutHub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="place-page">
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-light">
+    <div class="navbar-container">
+      <div class="navbar-brand">
+        <a href="index.html" class="brand-title" style="color: #333; text-decoration: none;">🌟 HangoutHub</a>
+      </div>
+      <button id="backCityBtn" class="btn btn-secondary">← Back to City</button>
+    </div>
+  </nav>
+
+  <!-- Place Details -->
+  <main class="place-details">
+    <div class="details-wrapper">
+      <!-- Image Section -->
+      <section class="image-section">
+        <img id="detailsMainImage" src="assets/hero.jpg" alt="Place" class="main-image">
+        <div id="detailsThumbs" class="thumbnail-strip"></div>
+      </section>
+
+      <!-- Info Section -->
+      <section class="info-section">
+        <!-- Header -->
+        <div class="info-header">
+          <h1 id="detailsName" class="place-name">Place Name</h1>
+          <div class="place-badges">
+            <span class="badge badge-category" id="detailsCategory">Category</span>
+            <span class="badge badge-rating">⭐ <span id="detailsRating">4.0</span>/5</span>
+          </div>
+        </div>
+
+        <!-- Description -->
+        <div class="info-block">
+          <h3>About</h3>
+          <p id="detailsDescription">Description goes here</p>
+        </div>
+
+        <!-- Features -->
+        <div class="info-block">
+          <h3>Amenities</h3>
+          <div id="detailsFeaturesList" class="features-grid"></div>
+        </div>
+
+        <!-- Actions -->
+        <div class="action-buttons">
+          <a id="detailsMapLink" href="#" target="_blank" class="btn btn-primary btn-lg">📍 Get Directions</a>
+          <button id="backCityPageBtn" class="btn btn-secondary btn-lg">← Back to City</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Login Modal -->
+  <div id="loginModal" class="modal hidden">
+    <div class="modal-backdrop"></div>
+    <div class="modal-window">
+      <button id="closeLoginBtn" class="modal-close">&times;</button>
+      <div class="modal-box">
+        <h2 class="modal-title">Welcome Back</h2>
+        <form id="loginForm" class="login-form">
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="your@email.com" required>
+          </div>
+          <div class="field">
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="••••••••" required>
+          </div>
+          <button type="submit" class="btn btn-block btn-primary">Sign In</button>
+        </form>
+        <p class="modal-footer">Don't have an account? <a href="#">Create one</a></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

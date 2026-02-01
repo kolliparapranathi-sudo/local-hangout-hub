@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HangoutHub - Discover Your Perfect Hangout</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="landing-page">
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-landing">
+    <div class="navbar-container">
+      <div class="navbar-brand">
+        <h1 class="brand-title">🌟 HangoutHub</h1>
+      </div>
+      <button id="loginNavBtn" class="btn btn-nav-login">Sign In</button>
+    </div>
+  </nav>
+
+  <!-- Hero Banner -->
+  <section class="hero">
+    <div class="hero-background">
+      <img src="assets/hero.jpg" alt="Hangout places" class="hero-img">
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-body">
+      <h1 class="hero-title">
+        <span class="gradient-text">Find Your Perfect Hangout</span>
+      </h1>
+      <p class="hero-desc">Discover amazing places to eat, meet friends, and create unforgettable memories</p>
+      <button id="exploreBtn" class="btn btn-lg btn-primary">Explore Cities</button>
+    </div>
+  </section>
+
+  <!-- Login Modal -->
+  <div id="loginModal" class="modal hidden">
+    <div class="modal-backdrop"></div>
+    <div class="modal-window">
+      <button id="closeLoginBtn" class="modal-close">&times;</button>
+      <div class="modal-box">
+        <h2 class="modal-title">Welcome Back</h2>
+        <form id="loginForm" class="login-form">
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="your@email.com" required>
+          </div>
+          <div class="field">
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="••••••••" required>
+          </div>
+          <button type="submit" class="btn btn-block btn-primary">Sign In</button>
+        </form>
+        <p class="modal-footer">Don't have an account? <a href="#">Create one</a></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
